@@ -1,0 +1,19 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Secrets (NUNCA subir al repo)
+.streamlit/secrets.toml
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de datos (opcionales, descomentar si no quieres subirlos)
+# *.xml
+# *.xls
